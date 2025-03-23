@@ -8,13 +8,13 @@ Esta sección define los diferentes **tipos de usuario** en el sistema TrazApp S
 
 | **Rol**                         | **Descripción**                                                                 |
 |----------------------------------|---------------------------------------------------------------------------------|
-| **Administrador del sistema**    | Tiene acceso total a la plataforma. Gestiona usuarios, configuraciones generales, especies visibles y monitoreo general. |
-| **Responsable de supermercado**  | Administra un supermercado específico. Puede registrar y gestionar tiendas, centros de distribución, proveedores y consultar reportes. |
-| **Responsable de tienda**        | Gestiona pedidos asignados a su tienda. Recibe notificaciones, acepta o rechaza pedidos y genera reportes. |
-| **Responsable de centro de distribución** | Recibe pedidos desde proveedores y coordina el envío a tiendas. También genera reportes logísticos. |
-| **Proveedor**                    | Visualiza y gestiona pedidos desde supermercados. Accede al mercado virtual y recibe notificaciones. |
-| **Comerciante**                  | Registra desembarques desde la app móvil. Sus productos se publican automáticamente en el mercado virtual. |
-| **Usuario visitante**            | Puede acceder al mercado virtual de forma pública, sin autenticación. Solo lectura.
+| **Administrador del sistema**    | Acceso total a todos los catálogos, usuarios y configuraciones. Gestiona permisos, especies visibles y monitorea el sistema. |
+| **Responsable de supermercado**  | Administra supermercados, tiendas, centros de distribución y proveedores. Puede consultar el mercado virtual y generar reportes. |
+| **Responsable de tienda**        | Gestiona pedidos recibidos, acepta/rechaza órdenes y genera reportes.           |
+| **Responsable de centro de distribución** | Coordina recepción de pedidos de proveedores y envío a tiendas.                |
+| **Proveedor**                    | Visualiza y gestiona pedidos, accede al mercado virtual y recibe notificaciones. |
+| **Comerciante**                  | Publica productos mediante la app móvil. Registra desembarques que alimentan el mercado virtual. |
+| **Usuario visitante**            | Accede públicamente al mercado virtual en modo de solo lectura. *(no autenticado)* |
 
 ---
 
@@ -43,12 +43,26 @@ Esta sección define los diferentes **tipos de usuario** en el sistema TrazApp S
 
 ---
 
+## 🧾 Política de Registro de Usuarios
+
+| **Tipo de usuario**             | ¿Puede registrarse directamente? | ¿Quién lo registra?                            |
+|----------------------------------|:-------------------------------:|------------------------------------------------|
+| **Responsable de supermercado**  | ✅ Sí                           | El usuario se registra desde el formulario público |
+| **Proveedor**                    | ✅ Sí                           | El usuario se registra desde el formulario público |
+| **Responsable de tienda**        | ❌ No                           | Lo registra el Responsable de supermercado      |
+| **Centro de distribución**       | ❌ No                           | Lo registra el Responsable de supermercado      |
+| **Administrador del sistema**    | ❌ No                           | Se crea de forma interna (único acceso total)   |
+| **Comerciante (App móvil)**      | ❌ No                           | Ya está registrado en TrazApp                   |
+| **Visitante**                    | ❌ No aplica                   | No requiere registro (acceso público)           |
+
+---
+
 ## 🔄 Consideraciones Técnicas
 
-- Los roles deben estar gestionados desde backend mediante un sistema de control de acceso basado en permisos.
-- Cada endpoint debe validar el token JWT e identificar el rol del usuario.
-- El frontend debe renderizar dinámicamente las opciones del menú y los accesos según el rol.
-- Los roles deben ser asignados y editables solo por el **Administrador del sistema**.
+- El formulario de **registro público** estará disponible para los roles: **Supermercado** y **Proveedor**.
+- Los roles de **Tienda** y **Centro de distribución** deben ser creados por un supermercado desde su panel de administración.
+- Cada usuario registrado será redirigido a su vista según el rol asignado.
+- Todos los accesos están protegidos mediante autenticación y control de permisos por backend.
 
 ---
 

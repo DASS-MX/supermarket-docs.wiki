@@ -17,4 +17,4 @@ Bienvenido al repositorio oficial de documentación del módulo TrazApp Supermer
 
 ---
 
-> Última actualización: {{Fecha de actualización}}
+> Última actualización: 23 de Marzo del 2025

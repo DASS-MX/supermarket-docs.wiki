@@ -11,25 +11,43 @@ Esta sección describe la arquitectura funcional del sistema TrazApp Supermercad
   - Notificaciones personales.
 
 - **Mercado Virtual**
-  - Visualización de lotes, filtros, exportación y detalle de producto.
+  - Visualización de lotes
+  - Filtros
+  - Exportación y detalle de producto.
 
 - **Administrador del Sistema**
-  - Gestión de usuarios, especies visibles, monitoreo general, reportes.
+  - Gestión de usuarios
+  - Gestión de catálogos
+  - Monitoreo general
+  - Reportes
 
 - **Supermercado**
-  - Gestión de tiendas, centros de distribución, proveedores, reportes.
+  - Gestión de tiendas
+  - Gestión de centros de distribución
+  - Gestión de proveedores
+  - Reportes
 
 - **Tienda**
-  - Aceptación de pedidos, notificaciones por correo, reportes individuales.
+  - Aceptación de pedidos
+  - Notificaciones por correo
+  - Reportes
 
 - **Centro de Distribución**
-  - Recepción/envío de pedidos, seguimiento logístico, notificaciones.
+  - Recepción/envío de pedidos
+  - Seguimiento logístico
+  - Reportes
+  - Notificaciones por correo
 
 - **Proveedor**
-  - Gestión de pedidos, acceso a mercado virtual, notificaciones y reportes.
+  - Gestión de pedidos
+  - Acceso a mercado virtual
+  - Notificaciones por correo
+  - Reportes.
 
 - **Comerciante (App móvil)**
-  - Registro de desembarques, publicación de productos, sincronización con backend.
+  - Registro de desembarques
+  - Publicación de productos en mercado virtual (envío a del producto a Mercados)
+  - Sincronización con backend.
 
 ## Diagrama Jerárquico
 

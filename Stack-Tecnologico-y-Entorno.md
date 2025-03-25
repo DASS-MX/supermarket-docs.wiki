@@ -55,7 +55,7 @@ El sistema está compuesto por una arquitectura modular desacoplada basada en se
 ## 📱 App Móvil - Comerciante
 
 - **Plataforma:** Android
-- **Lenguaje base:** Java/Kotlin (existente)
+- **Lenguaje base:** React Native (existente)
 - **Actualización:** Integración con backend para registro de desembarques y sincronización con mercado virtual
 - **Autenticación:** Con la misma cuenta asociada a TrazApp
 

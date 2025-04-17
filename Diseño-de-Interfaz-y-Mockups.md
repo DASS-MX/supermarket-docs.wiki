@@ -6,9 +6,9 @@ Esta sección centraliza el acceso a los mockups de alta fidelidad del sistema *
 
 ## 🔗 Acceso general a los diseños
 
-👉 [Ver mockups - superadmin en V0](https://v0.dev/chat/traz-app-supermarket-dashboard-CGN3zuUcyz0)
-👉 [Ver mockups - supermercado](https://v0.dev/chat/traz-app-spmkt-supermercados-97qFJFtvLSO)
-👉 [Ver mockups - tienda](https://v0.dev/chat/fork-of-traz-app-spmkt-tienda-x3Cs3VIlXDs)
+- 👉 [Ver mockups - superadmin en V0](https://v0.dev/chat/traz-app-supermarket-dashboard-CGN3zuUcyz0)
+- 👉 [Ver mockups - supermercado](https://v0.dev/chat/traz-app-spmkt-supermercados-97qFJFtvLSO)
+- 👉 [Ver mockups - tienda](https://v0.dev/chat/fork-of-traz-app-spmkt-tienda-x3Cs3VIlXDs)
 
 ---
 
